@@ -1393,7 +1393,7 @@ unsafe static class Render
 
 // MARK: - Win32 plumbing
 
-static unsafe class Program
+static unsafe partial class Program
 {
     // --- constants
     const uint WS_POPUP = 0x80000000;
@@ -1567,6 +1567,7 @@ static unsafe class Program
 
         ShowWindow(overlay, SW_SHOWNOACTIVATE);
         AddTrayIcon();
+        Net.Start(settings, settingsPath);            // 上报一次打开 + 查更新，后台线程跑，失败就静默
         SetTimer(overlay, (UIntPtr)TIMER_FRAME, Cfg.FrameMs, IntPtr.Zero);
         // Show the how-to-play tips once, the very first time the app opens
         if (!Setting("seenGuide"))
