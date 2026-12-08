@@ -4,6 +4,7 @@
     <OutputType>WinExe</OutputType>
     <TargetFramework>net8.0</TargetFramework>
     <AssemblyName>NaiwaIsComing</AssemblyName>
+    <ApplicationIcon>..\assets\app.ico</ApplicationIcon>
     <RootNamespace>WinterIsComing</RootNamespace>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <Nullable>disable</Nullable>

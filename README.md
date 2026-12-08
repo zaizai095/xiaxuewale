@@ -67,9 +67,12 @@ windows/
   WinterIsComing.csproj
 tools/
   gen2.ps1            # 从原图生成贴图：抠白底 + 反白边 + 预乘 alpha → 写出 Sprites.cs
+  make_icon.py        # 从白底 PNG 生成多尺寸 app.ico（16/24/32/48/64/128/256）
   GenSprites.ps1      # 初版贴图脚本（历史）
   patch*.ps1          # 历史改码脚本
-assets/icon.png       # 原始素材
+assets/
+  app.ico             # 程序图标（已通过 csproj 的 ApplicationIcon 编进 exe）
+  icon-source.png     # 图标原始素材（白底）
 ```
 
 ### 换自己的贴图
