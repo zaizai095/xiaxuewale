@@ -1,4 +1,4 @@
-# 🐸 奶蛙来了 · Naiwa Is Coming
+# 🐸 下雪蛙了 · XiaXueWaLe
 
 > 一群奶蛙从天上掉下来，落在你的窗口、任务栏和屏幕边上。
 > 用鼠标搓一搓，它们会团成球；三只叠在一起，就变出一只戴红围巾的奶蛙雪人。
@@ -15,7 +15,7 @@ Windows 桌面小玩意，纯 Win32 + GDI 手写渲染，**单文件、免安装
 
 | | |
 |---|---|
-| **Windows（免安装）** | 到 [Releases](../../releases/latest) 下载 `NaiwaIsComing-v1.0.0-win64.exe`（就是「奶蛙来了」），双击就能跑 |
+| **Windows（免安装）** | 到 [Releases](../../releases/latest) 下载 `XiaXueWaLe-v1.0.0-win64.exe`（就是「下雪蛙了」），双击就能跑 |
 | **体积** | 约 66 MB（.NET 8 自包含单文件，机器上不需要装 .NET） |
 | **系统** | Windows 10 / 11，64 位 |
 
@@ -43,7 +43,7 @@ Windows 桌面小玩意，纯 Win32 + GDI 手写渲染，**单文件、免安装
   | 怎么玩 | 再弹一次玩法引导 |
   | 退出 | 关掉 |
 
-设置会记在 `%APPDATA%\NaiwaIsComing\settings.txt`，下次打开还是你上次的样子。
+设置会记在 `%APPDATA%\XiaXueWaLe\settings.txt`，下次打开还是你上次的样子。
 
 ---
 
@@ -56,7 +56,7 @@ cd windows
 dotnet publish WinterIsComing.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -o ..\out
 ```
 
-产物是 `out\NaiwaIsComing.exe`（就是发布出去的那个 `奶蛙来了.exe`，改个名而已）。
+产物是 `out\XiaXueWaLe.exe`（就是发布出去的那个 `下雪蛙了.exe`，改个名而已）。
 
 源码结构：
 
@@ -93,7 +93,7 @@ assets/
 本项目是 [**yike-shi / WINTER_IS_COMING**](https://github.com/yike-shi/WINTER_IS_COMING) 的 Windows 端二改：
 
 - 原始创意、雪花粒子系统、堆雪/滚球/堆雪人的手感全部来自原作者 [Shi Yike](https://github.com/yike-shi)；
-- 在此基础上做了：全部贴图换成奶蛙（雪花、胖蛙、奶蛙球、雪人四组）、任意尺寸双线性绘制、整只雪人贴图、界面与菜单中文化、配置目录改名 `NaiwaIsComing`。
+- 在此基础上做了：全部贴图换成奶蛙（雪花、胖蛙、奶蛙球、雪人四组）、任意尺寸双线性绘制、整只雪人贴图、界面与菜单中文化、配置目录改名 `XiaXueWaLe`。
 
 如果喜欢这个玩法，请也给原仓库点个 star ⭐
 

@@ -1,4 +1,4 @@
-﻿// 奶蛙来了 for Windows — 一群奶蛙落在你的桌面上。
+// 下雪蛙了 for Windows — 一群奶蛙落在你的桌面上。
 // 基于 yike-shi/WINTER_IS_COMING 的 Windows 版二改（MIT License，原作者版权见 LICENSE）。
 // Snow piles up on top of windows and on the taskbar, and flies off when you drag a window.
 // Roll snowballs by sliding the mouse over the snow, push them, carry them, stack three into a snowman,
@@ -1524,7 +1524,7 @@ static unsafe class Program
     static float mouseX, mouseY;              // logical pixels
     static readonly Dictionary<string, string> settings = new();
     static readonly string settingsPath = Path.Combine(
-        Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "NaiwaIsComing", "settings.txt");
+        Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "XiaXueWaLe", "settings.txt");
     static readonly List<Win> found = new();
     static readonly StringBuilder clsName = new(64);
 
@@ -1542,7 +1542,7 @@ static unsafe class Program
             lpfnWndProc = Marshal.GetFunctionPointerForDelegate(wndProc),
             hInstance = inst,
             hCursor = LoadCursorW(IntPtr.Zero, (IntPtr)32512),
-            lpszClassName = "NaiwaIsComingWnd",
+            lpszClassName = "XiaXueWaLeWnd",
         };
         RegisterClassExW(ref wc);
 
@@ -1550,10 +1550,10 @@ static unsafe class Program
         bh = GetSystemMetrics(1);   // SM_CYSCREEN
         // Transparent, click-through, always on top, never takes focus, not in Alt+Tab
         overlay = CreateWindowExW(WS_EX_LAYERED | WS_EX_TRANSPARENT | WS_EX_TOPMOST | WS_EX_TOOLWINDOW | WS_EX_NOACTIVATE,
-                                  "NaiwaIsComingWnd", "奶蛙来了", WS_POPUP, 0, 0, bw, bh,
+                                  "XiaXueWaLeWnd", "下雪蛙了", WS_POPUP, 0, 0, bw, bh,
                                   IntPtr.Zero, IntPtr.Zero, inst, IntPtr.Zero);
         // A hidden window that owns the tray icon and its menu
-        tray = CreateWindowExW(WS_EX_TOOLWINDOW, "NaiwaIsComingWnd", "奶蛙来了 tray", WS_POPUP, 0, 0, 0, 0,
+        tray = CreateWindowExW(WS_EX_TOOLWINDOW, "XiaXueWaLeWnd", "下雪蛙了 tray", WS_POPUP, 0, 0, 0, 0,
                                IntPtr.Zero, IntPtr.Zero, inst, IntPtr.Zero);
 
         uint dpi = GetDpiForWindow(overlay);
@@ -1737,7 +1737,7 @@ static unsafe class Program
             "•  抖一抖：拖动窗口，堆上的奶蛙会滑落\n" +
             "•  挂彩灯：托盘图标 → 彩灯 ✨\n\n" +
             "所有开关都在右下角托盘的雪花蛙图标里（看不到就点任务栏的 ^ 展开）。";
-        MessageBoxW(IntPtr.Zero, text, "欢迎来到 奶蛙来了 ❄", MB_OK | MB_ICONINFORMATION | MB_SETFOREGROUND | MB_TOPMOST);
+        MessageBoxW(IntPtr.Zero, text, "欢迎来到 下雪蛙了 ❄", MB_OK | MB_ICONINFORMATION | MB_SETFOREGROUND | MB_TOPMOST);
     }
 
     // MARK: Windows on screen
@@ -1818,7 +1818,7 @@ static unsafe class Program
     {
         cbSize = (uint)Marshal.SizeOf<NOTIFYICONDATAW>(),
         hWnd = tray, uID = 1, uCallbackMessage = WM_TRAY, hIcon = trayIcon,
-        szTip = "奶蛙来了 ❄", szInfo = "", szInfoTitle = "",
+        szTip = "下雪蛙了 ❄", szInfo = "", szInfoTitle = "",
     };
 
     static void ShowMenu()
